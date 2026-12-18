@@ -1,0 +1,20 @@
+{
+  "name": "foursight_core",
+  "package": "foursight-core",
+  "version": "1.0.0",
+  "title": "مكتبة foursight_core للغة APL",
+  "description": "مكتبة foursight_core للغة APL. كلمات عربية للغة APL تلف حزمة foursight_core.",
+  "entry": "foursight_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "foursight-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "foursight_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-foursight_core"
+}
